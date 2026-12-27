@@ -1,0 +1,28 @@
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+
+# Supply seed_urls, search_topics, or both. Crawling is limited to these results;
+# the crawler does not follow page links.
+seed_urls:
+  - https://www.python.org/about/
+search_topics: []
+
+moderation:
+  min_word_count: 80
+  max_toxicity_score: 0.25
+  blocked_keywords: []
+  deduplicate: true
+  quality_threshold: 0.55
+  max_pages: 20
+  max_words_per_chunk: 500
+  requests_per_second: 0.5
+
+training:
+  lora_r: 8
+  lora_alpha: 16
+  epochs: 1
+  batch_size: 1
+  learning_rate: 0.0002
+  use_4bit: false
+  max_seq_length: 1024
+  output_dir: outputs/adapter
+  dataset_path: data/approved.jsonl

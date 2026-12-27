@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Data, model weights, caches, and training outputs
+data/
+datasets/
+models/
+outputs/
+cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Tooling and OS files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
