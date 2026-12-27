@@ -82,10 +82,10 @@ def load_config(path: str | Path) -> dict[str, Any]:
 def _number(
     section: dict[str, Any],
     key: str,
-    default: int | float,
+    default: float,
     *,
-    minimum: int | float,
-    maximum: int | float | None = None,
+    minimum: float,
+    maximum: float | None = None,
     integer: bool = False,
 ) -> None:
     value = section.get(key, default)

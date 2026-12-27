@@ -6,6 +6,7 @@ import argparse
 import logging
 import sys
 from typing import Any
+
 from src.config import ConfigurationError, load_config
 from src.crawler import WebCrawler
 from src.dataset_builder import build_dataset

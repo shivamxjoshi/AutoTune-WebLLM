@@ -1,5 +1,7 @@
 # AutoTune-WebLLM
 
+[![CI](https://github.com/shivamxjoshi/AutoTune-WebLLM/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shivamxjoshi/AutoTune-WebLLM/actions/workflows/ci.yml)
+
 A small Python pipeline for collecting a bounded set of public web pages, applying configurable quality and moderation checks, writing a JSONL dataset, and fine-tuning a Hugging Face causal language model with LoRA or QLoRA.
 
 > **Important:** This project is an educational data-preparation and fine-tuning tool, not a fully automated safety system. The built-in toxicity signal is a small lexical heuristic, not a classifier. Review source rights, samples, and model behavior yourself before training or publishing.
